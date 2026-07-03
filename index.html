@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew Haven | Crafted Coffee, Served with Passion</title>
+  <meta name="description" content="Brew Haven — a premium coffee house serving freshly brewed coffee from the finest beans around the world.">
+
+  <!-- Google Fonts: Playfair Display for headings, Poppins for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- NAVIGATION BAR -->
+  <!-- ============================= -->
+  <header class="navbar">
+    <nav class="nav container">
+      <a href="#home" class="logo">Brew<span>Haven</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============================= -->
+  <!-- HERO SECTION -->
+  <!-- ============================= -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="eyebrow">Est. Small Batch Roastery</p>
+      <h1>Crafted Coffee,<br> Served with <em>Passion</em></h1>
+      <p class="hero-sub">Experience freshly brewed coffee made from the finest beans around the world.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline">Visit Us</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============================= -->
+  <!-- ABOUT US SECTION -->
+  <!-- ============================= -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <div class="image-frame">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=1000&auto=format&fit=crop" alt="Interior of Brew Haven café with warm lighting">
+        </div>
+        <div class="about-badge">
+          <span class="badge-year">12+</span>
+          <span class="badge-text">Years of Craft</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="section-eyebrow">Our Story</p>
+        <h2>A Cup Poured with Purpose</h2>
+        <p>Brew Haven began as a single roasting cart on a quiet corner, fueled by a stubborn belief that coffee deserves the same care as a fine meal. Today, we still hand-select every lot, roast in small batches, and pull each shot to order.</p>
+        <p>Our mission is simple: source responsibly, roast honestly, and serve every guest like they're family. From the first knock of beans into the grinder to the last sip in your cup, nothing here is rushed.</p>
+
+        <div class="feature-cards">
+          <div class="feature-card">
+            <span class="feature-icon">☕</span>
+            <h3>Premium Beans</h3>
+            <p>Single-origin beans sourced directly from trusted farms.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">🌱</span>
+            <h3>Organic Ingredients</h3>
+            <p>Certified organic milk, syrups, and seasonal add-ins.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">❤️</span>
+            <h3>Made with Passion</h3>
+            <p>Every cup is crafted by baristas who love the craft.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- MENU SECTION -->
+  <!-- ============================= -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <p class="section-eyebrow center">Our Menu</p>
+      <h2 class="section-title center">Something for Every Craving</h2>
+
+      <!-- Coffee Category -->
+      <div class="menu-category">
+        <h3 class="category-title">Coffee</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Espresso</h4><span class="price">$3.50</span></div>
+              <p>A bold, concentrated shot with a rich crema finish.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Cappuccino</h4><span class="price">$4.50</span></div>
+              <p>Espresso layered with steamed milk and silky foam.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1561047029-3000c68339ca?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Latte</h4><span class="price">$4.75</span></div>
+              <p>Smooth espresso balanced with velvety steamed milk.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Americano</h4><span class="price">$3.75</span></div>
+              <p>Espresso diluted with hot water for a lighter body.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tea Category -->
+      <div class="menu-category">
+        <h3 class="category-title">Tea</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Green Tea</h4><span class="price">$3.25</span></div>
+              <p>Delicate, grassy notes steeped to gentle perfection.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1536256263959-770b48d82b0a?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Matcha</h4><span class="price">$4.25</span></div>
+              <p>Stone-ground Japanese matcha whisked to a smooth froth.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Lemon Tea</h4><span class="price">$3.50</span></div>
+              <p>Bright citrus and black tea with a hint of honey.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts Category -->
+      <div class="menu-category">
+        <h3 class="category-title">Desserts</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1567171466295-4afa63d45416?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Cheesecake</h4><span class="price">$5.50</span></div>
+              <p>Creamy New York-style cheesecake, baked in-house.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Brownie</h4><span class="price">$4.00</span></div>
+              <p>Fudgy dark chocolate brownie with a crackled top.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop');"></div>
+            <div class="menu-info">
+              <div class="menu-top"><h4>Croissant</h4><span class="price">$3.75</span></div>
+              <p>Buttery, flaky layers baked fresh every morning.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- FEATURED DRINKS SECTION -->
+  <!-- ============================= -->
+  <section class="featured">
+    <div class="container">
+      <p class="section-eyebrow center">Fan Favorites</p>
+      <h2 class="section-title center">Featured Drinks</h2>
+
+      <div class="featured-grid">
+        <article class="featured-card">
+          <div class="featured-badge">Best Seller</div>
+          <div class="featured-img" style="background-image:url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=1000&auto=format&fit=crop');"></div>
+          <div class="featured-body">
+            <h3>Caramel Latte</h3>
+            <p>Espresso and steamed milk swirled with house-made caramel.</p>
+          </div>
+        </article>
+
+        <article class="featured-card">
+          <div class="featured-badge">Best Seller</div>
+          <div class="featured-img" style="background-image:url('https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=1000&auto=format&fit=crop');"></div>
+          <div class="featured-body">
+            <h3>Cold Brew</h3>
+            <p>Steeped for eighteen hours for a smooth, low-acid finish.</p>
+          </div>
+        </article>
+
+        <article class="featured-card">
+          <div class="featured-badge">Best Seller</div>
+          <div class="featured-img" style="background-image:url('https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?q=80&w=1000&auto=format&fit=crop');"></div>
+          <div class="featured-body">
+            <h3>Mocha Delight</h3>
+            <p>Rich espresso, dark chocolate, and a cloud of whipped cream.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- CUSTOMER REVIEWS SECTION -->
+  <!-- ============================= -->
+  <section id="reviews" class="reviews">
+    <div class="container">
+      <p class="section-eyebrow center">Testimonials</p>
+      <h2 class="section-title center">What Our Guests Say</h2>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Hands down the best latte in the city. The atmosphere feels like a warm hug on a rainy day."</p>
+          <div class="review-person">
+            <div class="review-avatar" style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop');"></div>
+            <div>
+              <h4>Ananya Rao</h4>
+              <span>Regular Guest</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"You can genuinely taste the quality of the beans. The croissants are unreal too — I come here every weekend."</p>
+          <div class="review-person">
+            <div class="review-avatar" style="background-image:url('https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200&auto=format&fit=crop');"></div>
+            <div>
+              <h4>Marcus Lee</h4>
+              <span>Food Blogger</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Brew Haven is my office away from office. Great wifi, better coffee, and the staff remembers my order."</p>
+          <div class="review-person">
+            <div class="review-avatar" style="background-image:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop');"></div>
+            <div>
+              <h4>Priya Nair</h4>
+              <span>Local Freelancer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- GALLERY SECTION -->
+  <!-- ============================= -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <p class="section-eyebrow center">Gallery</p>
+      <h2 class="section-title center">Moments Brewed In-House</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=600&auto=format&fit=crop" alt="Latte art close up"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600&auto=format&fit=crop" alt="Coffee beans in a scoop"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=600&auto=format&fit=crop" alt="Barista pouring coffee"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=600&auto=format&fit=crop" alt="Cup of coffee on a wooden table"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=600&auto=format&fit=crop" alt="Coffee shop counter"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?q=80&w=600&auto=format&fit=crop" alt="Espresso machine in action"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=600&auto=format&fit=crop" alt="Coffee shop seating area"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600&auto=format&fit=crop" alt="Fresh pastries on display"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- CONTACT SECTION -->
+  <!-- ============================= -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2>Visit Brew Haven</h2>
+        <p class="contact-lead">Stop by for a cup, or send us a note — we'd love to hear from you.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon">📍</span>
+            <div><h4>Address</h4><p>24 Roastery Lane, Chennai, Tamil Nadu 600001</p></div>
+          </li>
+          <li>
+            <span class="contact-icon">📞</span>
+            <div><h4>Phone</h4><p>+91 98765 43210</p></div>
+          </li>
+          <li>
+            <span class="contact-icon">✉️</span>
+            <div><h4>Email</h4><p>hello@brewhaven.com</p></div>
+          </li>
+          <li>
+            <span class="contact-icon">🕐</span>
+            <div><h4>Business Hours</h4><p>Mon–Fri: 7am – 9pm &nbsp;|&nbsp; Sat–Sun: 8am – 10pm</p></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form">
+        <h3>Send Us a Message</h3>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us what's on your mind..." required></textarea>
+
+        <button type="submit" class="btn btn-primary full-width">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- FOOTER -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">Brew<span>Haven</span></a>
+        <p>Small-batch roasted, hand-poured, and served with care since day one. Come sit with us for a while.</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="Pinterest">p</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Brew Haven Coffee House. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
